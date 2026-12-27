@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>创造 · Eric Being Here</title><link rel=stylesheet href=creation.css>
+<main>
+<div id="stage">
+<video id="road" autoplay muted loop playsinline disablepictureinpicture poster="still.jpg" src="ride.mp4"></video>
+<button class="wall"><div class="screen"><img src="yinlu.webp" alt=""></div><span>01　银鹭牛奶花生　↗</span></button>
+<button class="wall"><div class="screen"><img src="voyage.webp" alt=""></div><span>02　未竟的远航　↗</span></button>
+</div>
+<header><a href="../index.html">ERIC BEING HERE</a><small>03 / 05</small><a href="../index.html">返回主页</a><button id="menu">作品目录　☰</button></header>
+<footer><h1>IDEAS<i>In Motion.</i></h1>创 造　 /　 从一个想法，到一段影像。</footer></main>
+<dialog id="list"><button onclick="this.parentNode.close()">关闭</button><h2>作品目录</h2><button onclick="watchFilm(0)">银鹭牛奶花生 <span>广告短片</span></button><button onclick="watchFilm(1)">未竟的远航 <span>AI 历史动画</span></button></dialog>
+<dialog id="room" aria-labelledby="filmTitle">
+<div class="bar"><button onclick="room.close()">←　返回隧道</button><b>ERIC BEING HERE</b><span>创造　 /　03</span></div>
+<div class="viewer">
+<section><div class="slate"><em id="serial"></em><span id="category"></span></div>
+<video id="film" controls playsinline></video>
+<div class="credit"><span>冯嘉乐　 /　 ERIC FENG</span><span id="roles"></span></div></section>
+<article><h2 id="filmTitle"></h2><em id="english" lang="en"></em>
+<div class="note"><h3>创意手记</h3><p id="idea"></p></div>
+<div class="note"><h3>我的工作</h3><p id="work"></p></div>
+<button id="next"></button></article></div></dialog>
+<script src="walls.js"></script><script src="films.js"></script></html>
